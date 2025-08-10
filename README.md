@@ -1,1 +1,1 @@
-# somniatestnet
+# somniatestnet is the best
